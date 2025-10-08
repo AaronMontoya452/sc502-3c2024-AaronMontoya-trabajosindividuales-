@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; 
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #3f3f3f;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; 
+    justify-content: flex-end;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 18px 25px;
+    display: block;
+    font-size: 1.05em;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #555; 
+}
+
+.perfil-card {
+    text-align: center;
+    max-width: 800px;
+    margin: 60px auto 30px auto;
+    padding: 50px;
+    background-color: white;
+    border-radius: 15px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.nombre-doctor {
+    color: #4CAF50; 
+    font-size: 2.8em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.especialidad {
+    color: #555;
+    font-size: 1.2em;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+#descripcion {
+    font-style: normal;
+    color: #333;
+    line-height: 1.5;
+    padding: 0 40px;
+    margin-bottom: 35px;
+    font-size: 1.05em;
+}
+
+.boton-cita {
+    background-color: #007bff;
+    color: #ffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.boton-cita:hover {
+    background-color: #ffff;
+}
+
+.seccion-titulo {
+    text-align: center;
+    margin-top: 50px;
+    color: #36454f;
+}
+
+.comentarios-contenedor {
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.tarjeta-comentario {
+    background-color: white;
+    padding: 25px; 
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    max-width: 350px;
+    flex: 1 1 300px;
+    text-align: center;
+    margin: 10px; 
+    align-self: flex-start; 
+}
+
+.tarjeta-comentario h4 {
+    color: #333;
+    margin-top: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.tarjeta-comentario p {
+    font-style: italic;
+    color: #444;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+
+.fecha-consulta {
+    font-size: 0.85em;
+    color: #888;
+    margin-top: 15px;
+    font-style: normal;
+}
