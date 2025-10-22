@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/js/main.js" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <title>Cálculo de Cargas Sociales</title>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">
+                        Search
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="mb-4 text-center">Cálculo de Cargas Sociales (Costa Rica)</h1>
+            </div>
+        </div>
+    <div class="row g-4">
+
+<!-- EJERCICIO 1: -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm border-primary">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">1. Calculadora</h5>
+                        <p class="card-text">Cálculo de monto de las cargas sociales, monto del impuesto de la renta y salario neto.</p>
+                        <div class="mb-3">
+                            <label for="salarioBruto" class="form-label">Salario bruto:</label>
+                            <input type="number" id="salarioBruto" class="form-control" value="0">
+                        </div>
+                        <button onclick="calcularMontos()" class="btn btn-primary w-100 mb-3">Ejecutar cálculo</button>
+                        <div id="resultadosEjercicio1" class="alert alert-light border">
+                            <p class="mb-1">Cargas sociales: ₡<span id="cargasSociales">0.00</span></p>
+                            <p class="mb-1">Impuesto de renta: ₡<span id="impuestoRenta">0.00</span></p>
+                            <p class="fw-bold mt-2">Salario neto: ₡<span id="salarioNeto">0.00</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+<!-- EJERCICIO 2: -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm border-secondary">
+                    <div class="card-body">
+                        <h5 class="card-title text-secondary">2. Manipulación del DOM</h5>
+                        <p id="parrafoOriginal" class="card-text">Haga clic en el botón para cambiar el párrafo.</p>
+                        <button id="botonCambiarParrafo" class="btn btn-secondary w-100">Cambiar párrafo</button>
+                    </div>
+                </div>
+            </div>
+
+<!-- EJERCICIO 3: -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm border-warning">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">3. Estructura de Control de Flujo</h5>
+                        <p class="card-text">Por favor ingrese su edad.</p>
+                        <button onclick="evaluarEdad()" class="btn btn-warning w-100">Ingrese su edad</button>
+                        <p id="resultadoEdad" class="alert alert-light mt-3 mb-0"></p>
+                    </div>
+                </div>
+            </div>
+
+<!-- EJERCICIO 4: -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm border-success">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">4. Manipulación de Arreglos</h5>
+                        <p class="card-text fw-bold">Lista de estudiantes:</p>
+                        <div id="listaEstudiantes" class="mb-3">
+                        </div>
+                        <p class="h6 fw-bold border-top pt-2">Promedio de notas: <span id="promedioNotas" class="text-success"></span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
